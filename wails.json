@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "revault",
+  "outputfilename": "ReVault",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm run build",
+  "frontend:dev:watcher": "pnpm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "imloama"
+  },
+  "info": {
+    "companyName": "imloama",
+    "productName": "ReVault",
+    "productVersion": "0.1.0",
+    "copyright": "Copyright (c) 2026 imloama",
+    "comments": "Windows System Reinstall Asset Audit & Encrypted Migration Client"
+  }
+}

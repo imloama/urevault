@@ -1,0 +1,49 @@
+# Build & Wails generated outputs
+build/bin/
+frontend/dist/
+frontend/node_modules/
+frontend/wailsjs/
+frontend/package.json.md5
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.syso
+
+# Local package manager & environment overrides
+.npmrc
+frontend/.npmrc
+.cache/
+.env
+.env.*
+
+# Local vaults, backups, and sensitive exports (never commit)
+*.revault.enc
+*.revault.bak
+ReVault-Backup*/
+revault-vault*/
+snapshots/
+manifest.json
+*.csv
+*.reg
+*.xml
+*.pem
+*.key
+preferences.json
+ai_sessions.json
+
+# OS, editor & local AI workspace directories
+.vscode/
+.idea/
+.claude/
+.gemini/
+.codex/
+.agents/
+.omx/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
